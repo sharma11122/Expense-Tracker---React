@@ -1,0 +1,168 @@
+.container {
+  width: 90%;
+  max-width: 420px;       /* limits width on large screens */
+  min-height: 70vh;
+  background: #fff;
+  padding: 20px;
+  margin: 40px auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.container h2 {
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.balance_box {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+/* Income & Expense Box */
+.income_expense {
+  background: #f1f1f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 5px;
+  margin: 10px 0;
+  padding: 15px 0;
+  flex-wrap: wrap;
+}
+
+.income_section,
+.expense_section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.income_expense h4 {
+  margin: 5px;
+}
+
+.income_expense #plus {
+  color: green;
+  font-weight: 600;
+}
+
+.income_expense #minus {
+  color: red;
+  font-weight: 600;
+}
+
+/* Transaction form */
+.transaction {
+  margin: 15px 0;
+}
+
+.transaction form {
+  margin: 10px 0;
+}
+
+.transaction form input {
+  width: 100%;
+  padding: 10px;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  background-color: rgb(243, 236, 236);
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.transaction button {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: rgb(122, 122, 234);
+  color: #fff;
+  cursor: pointer;
+  margin: 10px 0;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.transaction button:hover {
+  background: rgb(90, 90, 210);
+}
+
+/* History List */
+.history {
+  margin: 15px 0;
+}
+
+.history .lists {
+  margin: 12px 0;
+  list-style: none;
+  padding: 0;
+}
+
+.history .lists li {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fafafa;
+  padding: 8px 10px;
+  border-left: 5px solid;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  align-items: center;
+}
+
+.credit {
+  border-color: green;
+}
+
+.debit {
+  border-color: red;
+}
+
+.del_btn {
+  background: #ff5c5c;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 3px 6px;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.del_btn:hover {
+  background: #e14b4b;
+}
+
+/* ✅ Responsive Breakpoints */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .income_expense {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .container h2 {
+    font-size: 1.3rem;
+  }
+
+  .transaction form input,
+  .transaction button {
+    font-size: 0.9rem;
+  }
+}
